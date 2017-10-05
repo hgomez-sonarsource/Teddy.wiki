@@ -16,4 +16,8 @@ If you're not on 1.20.0, just upgrade your Rust env with rustup
 
     rustup update
 
-Congrats, you're ready to join the fun !
+Then fetch the source
+
+    git clone git@github.com:hgomez-sonarsource/Teddy.git
+
+Congrats, you're now ready to join the fun !
