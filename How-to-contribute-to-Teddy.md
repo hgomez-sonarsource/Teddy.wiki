@@ -12,7 +12,8 @@ check version
    rustc --version
    rustc 1.20.0 (f3d6973f4 2017-08-27)
 
-If you're not on 1.20.0, just upgrade your Rust env with 
+If you're not on 1.20.0, just upgrade your Rust env with rustup
 
     rustup update
 
+Congrats, you're ready to join the fun !
