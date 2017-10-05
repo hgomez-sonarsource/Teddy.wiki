@@ -16,8 +16,17 @@ If you're not on 1.20.0, just upgrade your Rust env with rustup
 
     rustup update
 
-Then fetch the source
+Then fetch the source and have a first try
 
     git clone git@github.com:hgomez-sonarsource/Teddy.git
+    cd Teddy
+    cargo run
+
+You should see 
+
+    Compiling teddy v0.1.0 (file:///home/henri/Documents/Sonar/GitHub/Teddy)
+    Finished dev [unoptimized + debuginfo] target(s) in 0.31 secs
+     Running `target/debug/teddy`
+    Teddy says: Hello World!
 
 Congrats, you're now ready to join the fun !
