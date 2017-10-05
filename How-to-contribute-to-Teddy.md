@@ -2,7 +2,7 @@ Install Rust environment
 
 * https://www.rust-lang.org/
 
-Don't be shy, and trust use curl to install rust environment 
+Don't be shy, and trust shell to install rust environment 
 
     curl https://sh.rustup.rs -sSf | sh
 
