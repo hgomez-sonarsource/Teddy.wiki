@@ -1,4 +1,4 @@
-HTTP for Rust
+Teddy will act as an HTTP server, let's found the proper HTTP support for Rust
 
 # Low level - Hyper 
 
