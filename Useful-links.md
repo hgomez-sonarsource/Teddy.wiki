@@ -13,6 +13,7 @@
 # Iron Examples
 
 * https://github.com/ojensen5115/pastebin-iron/blob/master/src/main.rs
+* https://github.com/brson/httptest/blob/master/src/main.rs
 
 # Rust libraries
 
