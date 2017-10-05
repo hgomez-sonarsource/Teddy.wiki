@@ -10,6 +10,10 @@
 
 * https://ojensen5115.github.io/rust/performance-nickel-vs-iron
 
+# Iron Examples
+
+* https://github.com/ojensen5115/pastebin-iron/blob/master/src/main.rs
+
 # Rust libraries
 
 * http://libs.rs/
